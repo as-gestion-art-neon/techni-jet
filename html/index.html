@@ -6,7 +6,7 @@
   <title>Techni-Jet — Rénovation Équipements Haute Pression</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Belleza&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
       --noir:    #111111;
@@ -46,7 +46,7 @@
     }
 
     .nav-logo {
-      font-family: 'Bebas Neue', sans-serif;
+      font-family: 'Belleza', sans-serif;
       font-size: 1.7rem;
       letter-spacing: 0.08em;
       color: var(--jaune);
@@ -124,7 +124,7 @@
 
     .hero h1 {
       position: relative;
-      font-family: 'Bebas Neue', sans-serif;
+      font-family: 'Belleza', sans-serif;
       font-size: clamp(3.5rem, 9vw, 8rem);
       line-height: 0.95;
       letter-spacing: 0.02em;
@@ -192,11 +192,62 @@
     }
 
     .section-title {
-      font-family: 'Bebas Neue', sans-serif;
+      font-family: 'Belleza', sans-serif;
       font-size: clamp(2.2rem, 4.5vw, 3.5rem);
       line-height: 1;
       color: var(--blanc);
       margin-bottom: 1.5rem;
+    }
+
+    /* ── STATS ── */
+    .stats-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0;
+      max-width: 900px;
+      margin: 4rem auto 0;
+      background: var(--noir);
+      border: 1px solid rgba(232,193,28,0.15);
+      border-radius: var(--rayon);
+      overflow: hidden;
+    }
+
+    .stat {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem 1.5rem;
+      text-align: center;
+    }
+
+    .stat-number {
+      font-family: 'Belleza', sans-serif;
+      font-size: 2.8rem;
+      color: var(--jaune);
+      line-height: 1;
+      margin-bottom: 0.4rem;
+    }
+
+    .stat-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(245,245,245,0.5);
+    }
+
+    .stat-sep {
+      width: 1px;
+      height: 60px;
+      background: rgba(232,193,28,0.12);
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 600px) {
+      .stats-bar { flex-wrap: wrap; }
+      .stat-sep { display: none; }
+      .stat { flex: 1 1 45%; }
     }
 
     /* ── ABOUT ── */
@@ -276,7 +327,7 @@
     }
 
     .service-card h3 {
-      font-family: 'Bebas Neue', sans-serif;
+      font-family: 'Belleza', sans-serif;
       font-size: 1.35rem;
       letter-spacing: 0.05em;
       color: var(--blanc);
@@ -342,7 +393,7 @@
     }
 
     .contact-info h2 {
-      font-family: 'Bebas Neue', sans-serif;
+      font-family: 'Belleza', sans-serif;
       font-size: clamp(2rem, 4vw, 3rem);
       line-height: 1;
       margin-bottom: 0.5rem;
@@ -420,7 +471,7 @@
     }
 
     .footer-brand {
-      font-family: 'Bebas Neue', sans-serif;
+      font-family: 'Belleza', sans-serif;
       font-size: 1.3rem;
       letter-spacing: 0.08em;
       color: var(--jaune);
@@ -474,7 +525,7 @@
     <div class="jet-line"></div>
     <p class="hero-eyebrow">La Roche-Posay · Vienne · France</p>
     <h1>Rénovation<br><em>Haute Pression</em></h1>
-    <p class="hero-sub">Diagnostic, révision complète et remise en état de vos équipements de nettoyage professionnel.</p>
+    <p class="hero-sub">Entreprise familiale depuis 1999 — 26 ans d'expertise en diagnostic, révision et remise en état d'équipements de nettoyage professionnel.</p>
     <div class="hero-cta">
       <a href="#contact" class="btn-primary">Nous contacter</a>
     </div>
@@ -485,13 +536,36 @@
     <div class="about-grid">
       <div class="about-text">
         <p class="section-label">Qui sommes-nous</p>
-        <h2 class="section-title">Expert en équipements haute pression</h2>
-        <p>Techni-Jet est spécialisé dans la rénovation et la remise en état d'équipements haute pression professionnels. Basés à La Roche-Posay, nous intervenons pour redonner une seconde vie à vos machines de nettoyage.</p>
-        <p>Notre atelier prend en charge tous types d'équipements : nettoyeurs haute pression, autolaveuses, balayeuses et matériels d'entretien industriel. Chaque machine repart révisée, testée et garantie.</p>
-        <p>Faire appel à Techni-Jet, c'est choisir la réparation plutôt que le remplacement — une démarche économique et responsable.</p>
+        <h2 class="section-title">26 ans d'expertise familiale</h2>
+        <p>Fondée en 1999 et transmise de génération en génération au sein de la même famille, <strong style="color:var(--blanc)">Techni-Jet est une entreprise indépendante ancrée dans la durée</strong>. Ce n'est pas seulement un atelier — c'est un savoir-faire qui se transmet, une réputation qui se construit intervention après intervention.</p>
+        <p>Depuis plus de deux décennies, nous sommes spécialisés dans la <strong style="color:var(--blanc)">rénovation et la remise en état d'équipements haute pression professionnels</strong>. Autolaveuses, nettoyeurs haute pression, balayeuses industrielles : chaque machine qui entre dans notre atelier à La Roche-Posay en repart révisée, testée et garantie.</p>
+        <p>Faire appel à Techni-Jet, c'est choisir <strong style="color:var(--jaune)">l'expérience sur le long terme plutôt que l'inconnu</strong> — et la réparation durable plutôt que le remplacement systématique.</p>
       </div>
       <div class="about-img">
         <img src="images/interieur.jpeg" alt="Atelier Techni-Jet — équipements haute pression en rénovation" />
+      </div>
+    </div>
+
+    <!-- Chiffres clés -->
+    <div class="stats-bar">
+      <div class="stat">
+        <span class="stat-number">26</span>
+        <span class="stat-label">Ans d'expérience</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat">
+        <span class="stat-number">1</span>
+        <span class="stat-label">Famille, une passion</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat">
+        <span class="stat-number">100%</span>
+        <span class="stat-label">Indépendant</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat">
+        <span class="stat-number">∞</span>
+        <span class="stat-label">Équipements remis en état</span>
       </div>
     </div>
   </section>
@@ -612,6 +686,17 @@
 
         <div class="contact-detail">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+          <div class="contact-detail-text">
+            <strong>Email</strong>
+            <span><a href="mailto:techni-jet@wanadoo.fr">techni-jet@wanadoo.fr</a></span>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
             <circle cx="12" cy="12" r="10"/>
             <polyline points="12 6 12 12 16 14"/>
           </svg>
@@ -637,7 +722,7 @@
   <footer>
     <div class="footer-brand">Techni-Jet</div>
     <p>3 rue des Lavandières — 86270 La Roche-Posay</p>
-    <p>© 2025 Techni-Jet. Tous droits réservés.</p>
+    <p>© 2025 Techni-Jet. Entreprise familiale depuis 1999.</p>
   </footer>
 
 </body>
